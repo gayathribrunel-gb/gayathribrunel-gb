@@ -84,7 +84,7 @@ Freelance Frontend Developer
 📫 Let's Connect!
 
 - 💼 LinkedIn: [Gayathri Guddeti](https://www.linkedin.com/in/gayathri-brunel/)
-- 🐙 GitHub: [Gayathrigayathribrunel-gb](https://github.com/Gayathrigayathribrunel-gb)
+- 🐙 GitHub: [gayathribrunel-gb](https://github.com/gayathribrunel-gb)
 - 📍 Location: London, United Kingdom
 
 ---
